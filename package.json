@@ -1,0 +1,16 @@
+{
+  "name": "normas-diagnosticos",
+  "version": "1.0.0",
+  "description": "Normas de escrita dos diagnósticos partilhadas pela OftalmoApp e pela EletroApp",
+  "main": "diagnosticos.js",
+  "private": true,
+  "license": "UNLICENSED",
+  "files": [
+    "diagnosticos.js",
+    "normalizar_diagnosticos.js",
+    "NORMAS.md"
+  ],
+  "scripts": {
+    "test": "node test/test_diagnosticos.js"
+  }
+}
