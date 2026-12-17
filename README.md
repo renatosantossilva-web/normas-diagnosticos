@@ -10,11 +10,13 @@ Regras de escrita dos diagnósticos usadas pela **OftalmoApp** e pela **EletroAp
 
 ## Como as aplicações o usam
 
-Cada aplicação tem no `package.json`, em `devDependencies`, uma versão fixa:
+Cada aplicação tem no `package.json`, em `devDependencies`, uma versão fixa, indicada por uma tag (`#v1.1.0`) ou pelo commit:
 
 ```json
-"normas-diagnosticos": "github:renatosantossilva-web/normas-diagnosticos#v1.0.0"
+"normas-diagnosticos": "github:renatosantossilva-web/normas-diagnosticos#<tag ou commit>"
 ```
+
+A versão 1.0.0 está fixada pelo commit, porque a tag não pôde ser enviada a partir da sessão do Claude. Para criar a tag no Windows: `git tag v1.0.0 <commit>` e `git push origin v1.0.0`.
 
 O webpack inclui as regras no `bundle.js`, por isso o instalador não precisa de `node_modules`.
 
@@ -27,7 +29,7 @@ O webpack inclui as regras no `bundle.js`, por isso o instalador não precisa de
    git tag v1.1.0
    git push origin main --tags
    ```
-4. Em cada aplicação, mudar `#v1.0.0` para `#v1.1.0` no `package.json`, correr `npm install` e, para corrigir os registos antigos:
+4. Em cada aplicação, mudar a versão no `package.json` para `#v1.1.0`, correr `npm install` e, para corrigir os registos antigos:
    ```
    npm run normalizar -- "<pasta de dados>"             (simulação)
    npm run normalizar -- "<pasta de dados>" --aplicar   (executa)
