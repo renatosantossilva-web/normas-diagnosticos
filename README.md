@@ -13,7 +13,7 @@ Regras de escrita dos diagnósticos usadas pela **OftalmoApp** e pela **EletroAp
 Cada aplicação tem no `package.json`, em `devDependencies`, uma versão fixa, indicada por uma tag (`#v1.1.0`) ou pelo commit:
 
 ```json
-"normas-diagnosticos": "github:renatosantossilva-web/normas-diagnosticos#<tag ou commit>"
+"normas-diagnosticos": "git+https://github.com/renatosantossilva-web/normas-diagnosticos.git#<tag ou commit>"
 ```
 
 A versão 1.0.0 está fixada pelo commit, porque a tag não pôde ser enviada a partir da sessão do Claude. Para criar a tag no Windows: `git tag v1.0.0 <commit>` e `git push origin v1.0.0`.
